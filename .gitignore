@@ -90,6 +90,9 @@ env.bak/
 venv.bak/ 
 # mkdocs documentation 
 /site 
+/env39
+env39
+env39/
 
 # mypy 
 .mypy_cache/ 
