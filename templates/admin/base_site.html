@@ -1,0 +1,17 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | {{ site_title|default:_('Мы вместе. Всероссисйкий конкурс.') }}{% endblock %}
+{% comment %} {% block extrastyle %}
+    <link rel="stylesheet" type="text/css" href="{% static 'admin/css/admin.css' %}">
+
+{% endblock %} {% endcomment %}
+
+{% comment %} <link rel="stylesheet" type="text/css" href="{% block stylesheet %}{% static 'admin/css/admin.css' %}{% endblock %}"> {% endcomment %}
+
+
+{% block branding %}
+<h1 id="site-name"><a href="{% url 'admin:index' %}">{{ site_header|default:_('Мы вместе. Админ панель') }}</a></h1>
+{% endblock %}
+
+{% block nav-global %}{% endblock %}

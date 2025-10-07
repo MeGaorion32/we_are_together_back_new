@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            border-collapse: collapse;            
+            border: 3px solid grey;
+            
+            }
+        
+        th, td {
+            border: 2px solid grey;
+            width: 200px;
+            padding-left: 20px;
+            }
+
+        .large {
+            width: 300px;
+            
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+
+</style>
+</head>
+<body>
+    <h1>Поздравляем, Ваша заявка одобрена</h1>
+
+<table>
+
+<tr>
+<th><p>Id работы</p></th>
+<th class="large"><p>Название работы</p></th>
+<th class="large"><p>ФИО участника</p></th>
+<th class="large"><p>Ссылка на работу</p></th>
+</tr>
+<tr>
+<td><p>{{ id }}</p></td>
+<td class="large"><p>{{ name }}</p></td>
+<td class="large"><p>{{ fio }}</p></td>
+<td class="large"><p><a href="{{ link }}">Ссылка на страницу работы</a></p></td>
+</tr>
+</table>
+
+
+    
+</body>
+</html>
